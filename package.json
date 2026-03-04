@@ -1,0 +1,16 @@
+{
+  "name": "modulo7",
+  "version": "1.0.0",
+  "description": "Configuración de conexión a PostgreSQL con pg Pool",
+  "main": "db-connect.js",
+  "scripts": {
+    "start": "node db-connect.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.18.2",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
